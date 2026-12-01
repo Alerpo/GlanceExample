@@ -54,5 +54,6 @@ dependencies {
     debugImplementation(libs.androidx.compose.ui.tooling)
     implementation( libs.androidx.glance.appwidget )
     implementation( libs.androidx.glance.material3 )
+    implementation("com.google.android.material:material:1.12.0")
 
 }
